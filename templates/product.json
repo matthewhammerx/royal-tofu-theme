@@ -33,7 +33,7 @@
             "extend_media": false,
             "zoom": false,
             "video_loop": false,
-            "hide_variant_images_from_gallery": true,
+            "hide_variant_images_from_gallery": false,
             "hide_variants": true,
             "padding-block-start": 13,
             "padding-block-end": 13,
