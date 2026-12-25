@@ -187,6 +187,7 @@
             "product_card_HNqdLC": {
               "type": "product-card",
               "name": "t:names.product_card",
+              "disabled": true,
               "settings": {
                 "product": "packs-econo-naturel",
                 "product_card_gap": 4,
