@@ -184,6 +184,21 @@
                 "manual_deal_block_id": ""
               }
             },
+            "button_jqPRNr": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Découvrir Naturel",
+                "link": "shopify://products/packs-econo-naturel",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
             "product_upsell_pelle": {
               "type": "product-upsell",
               "settings": {
@@ -299,6 +314,7 @@
             "price_7Bjjka",
             "variant_picker_LrjgR6",
             "kaching_bundles_app_block_6qLpmi",
+            "button_jqPRNr",
             "product_upsell_pelle",
             "product_upsell_yGHhVD",
             "buy_buttons_eYQEYi",
