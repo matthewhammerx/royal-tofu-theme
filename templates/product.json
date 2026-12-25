@@ -193,6 +193,20 @@
               },
               "blocks": {}
             },
+            "variant_picker_LrjgR6": {
+              "type": "variant-picker",
+              "name": "t:names.product_variant_picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
             "buy_buttons_eYQEYi": {
               "type": "buy-buttons",
               "settings": {
@@ -262,6 +276,7 @@
             "kaching_bundles_app_block_6qLpmi",
             "product_upsell_pelle",
             "product_upsell_yGHhVD",
+            "variant_picker_LrjgR6",
             "buy_buttons_eYQEYi",
             "text_aEtTtq"
           ]
