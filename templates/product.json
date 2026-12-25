@@ -163,6 +163,20 @@
               },
               "blocks": {}
             },
+            "variant_picker_LrjgR6": {
+              "type": "variant-picker",
+              "name": "t:names.product_variant_picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 8,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
             "kaching_bundles_app_block_6qLpmi": {
               "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
               "settings": {
@@ -213,20 +227,6 @@
                 "border_radius": 8,
                 "padding-block-start": 0,
                 "padding-block-end": 0
-              },
-              "blocks": {}
-            },
-            "variant_picker_LrjgR6": {
-              "type": "variant-picker",
-              "name": "t:names.product_variant_picker",
-              "settings": {
-                "variant_style": "buttons",
-                "show_swatches": true,
-                "alignment": "left",
-                "padding-block-start": 0,
-                "padding-block-end": 8,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
               },
               "blocks": {}
             },
@@ -297,10 +297,10 @@
           "block_order": [
             "group_icgrde",
             "price_7Bjjka",
+            "variant_picker_LrjgR6",
             "kaching_bundles_app_block_6qLpmi",
             "product_upsell_pelle",
             "product_upsell_yGHhVD",
-            "variant_picker_LrjgR6",
             "buy_buttons_eYQEYi",
             "text_aEtTtq"
           ]
