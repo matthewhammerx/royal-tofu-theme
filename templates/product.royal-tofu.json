@@ -184,6 +184,30 @@
                 "manual_deal_block_id": ""
               }
             },
+            "product_upsell_AMLm4z": {
+              "type": "product-upsell",
+              "name": "Upsell add-on",
+              "settings": {
+                "product": "packs-econo-naturel",
+                "heading": "",
+                "subtitle": "",
+                "badge": "",
+                "show_compare_price": true,
+                "show_variant_picker": true,
+                "sold_out_label": "Épuisé",
+                "open_cart_drawer": false,
+                "hide_kaching_upsells": true,
+                "background_color": "#ffffff",
+                "active_background_color": "#fdf3dc",
+                "border_color": "#f3e3a6",
+                "accent_color": "#f2b705",
+                "image_size": 50,
+                "border_radius": 8,
+                "padding-block-start": 0,
+                "padding-block-end": 0
+              },
+              "blocks": {}
+            },
             "product_card_HNqdLC": {
               "type": "product-card",
               "name": "t:names.product_card",
@@ -388,6 +412,7 @@
             "price_7Bjjka",
             "variant_picker_LrjgR6",
             "kaching_bundles_app_block_6qLpmi",
+            "product_upsell_AMLm4z",
             "product_card_HNqdLC",
             "product_upsell_pelle",
             "product_upsell_yGHhVD",
