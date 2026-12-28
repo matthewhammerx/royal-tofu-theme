@@ -52,7 +52,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/royaltofu-hero-20261228.jpg",
+        "image": "shopify://shop_images/royaltofu-hero-horizontal-20261228.jpg",
         "desktop_image_position": "center center",
         "mobile_image_position": "center center",
         "desktop_height": 620,
