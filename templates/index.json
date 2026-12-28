@@ -16,7 +16,7 @@
           "type": "heading",
           "settings": {
             "title": "Donne le traitement [[Royal]] à ton chat.",
-            "title_highlight_color": "#edc33d"
+            "title_highlight_color": "#059669"
           }
         },
         "text_WNghrU": {
@@ -97,9 +97,9 @@
         "mobile_sticker_width": 140,
         "mobile_sticker_left": 28,
         "mobile_sticker_bottom": 48,
-        "gradient_top": "#ffffff",
-        "gradient_middle": "#fdf4dc",
-        "gradient_bottom": "#e4c572",
+        "gradient_top": "#f8f0e5",
+        "gradient_middle": "#f8f0e5",
+        "gradient_bottom": "#f8f0e5",
         "heading_color": "#000000",
         "text_color": "#000000",
         "button_bg": "#000000",
