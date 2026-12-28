@@ -52,7 +52,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/royaltofu-hero-horizontal-20261228.jpg",
+        "image": "shopify://shop_images/royaltofu-hero-mobile-20261228.jpg",
         "desktop_image_position": "center center",
         "mobile_image_position": "center center",
         "desktop_height": 620,
@@ -64,7 +64,7 @@
         "desktop_padding_bottom": 40,
         "desktop_padding_sides": 60,
         "mobile_text_height": 320,
-        "mobile_image_height": 360,
+        "mobile_image_height": 640,
         "mobile_text_alignment": "center",
         "mobile_padding_top": 28,
         "mobile_padding_bottom": 28,
