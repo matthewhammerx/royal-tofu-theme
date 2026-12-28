@@ -16,19 +16,19 @@
           "type": "heading",
           "settings": {
             "title": "Donne le traitement [[Royal]] à ton chat.",
-            "title_highlight_color": "#059669"
+            "title_highlight_color": "#edc33d"
           }
         },
         "text_WNghrU": {
           "type": "text",
           "settings": {
-            "text": "Une propreté durable. Un air plus frais. Moins de nettoyage. Découvrez une nouvelle façon de gérer la litière."
+            "text": "Découvre Royal Tofu, la litière à base de tofu pensée pour la routine de ton chat."
           }
         },
         "buttons_CeaYkA": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Sauve 15% Aujourd'hui!",
+            "button_label_1": "Découvrir Royal Tofu",
             "button_link_1": "shopify://products/royal-tofu",
             "button_label_2": "",
             "button_link_2": ""
@@ -38,7 +38,7 @@
           "type": "rating_stars",
           "disabled": true,
           "settings": {
-            "label": "4.8 · 100,000 reviews"
+            "label": ""
           }
         }
       },
