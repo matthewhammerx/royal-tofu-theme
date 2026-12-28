@@ -202,13 +202,706 @@
         "mobile_padding_bottom": 48
       }
     },
+    "royal_tofu_image_text_4HMAyj": {
+      "type": "royal-tofu-image-text",
+      "blocks": {
+        "benefit_iw4P8U": {
+          "type": "benefit",
+          "settings": {
+            "icon": "✓",
+            "text": "Sans poussière"
+          }
+        },
+        "benefit_UwghPm": {
+          "type": "benefit",
+          "settings": {
+            "icon": "✓",
+            "text": "Fibres de soja naturelles"
+          }
+        },
+        "benefit_QD3ECj": {
+          "type": "benefit",
+          "settings": {
+            "icon": "✓",
+            "text": "Formule végétale biodégradable"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_iw4P8U",
+        "benefit_UwghPm",
+        "benefit_QD3ECj"
+      ],
+      "name": "Royal Tofu Image Text",
+      "settings": {
+        "image": "shopify://shop_images/royaltofu-demonstration-20261228.jpg",
+        "image_alt": "Une femme verse de la litière Royal Tofu dans un bac métallique",
+        "eyebrow": "",
+        "heading": "Une litière à base de tofu, tout simplement.",
+        "text": "<p>Découvrez Royal Tofu et ses granules à base de tofu pour la routine de votre chat.</p>",
+        "reverse_layout": false,
+        "mobile_image_first": true,
+        "text_alignment": "left",
+        "mobile_text_alignment": "center",
+        "image_ratio": "4 / 5",
+        "image_position": "top center",
+        "section_width": 1200,
+        "content_width": 560,
+        "desktop_gap": 60,
+        "mobile_gap": 30,
+        "image_radius": 24,
+        "background_color": "#f4efe6",
+        "image_background": "#eee7dc",
+        "eyebrow_color": "#7b6654",
+        "heading_color": "#2b211b",
+        "text_color": "#4b4038",
+        "strong_text_color": "#2b211b",
+        "benefit_text_color": "#2b211b",
+        "icon_bg": "#ffffff",
+        "icon_color": "#2b211b",
+        "eyebrow_size": 12,
+        "heading_size": 52,
+        "mobile_heading_size": 34,
+        "text_size": 18,
+        "mobile_text_size": 16,
+        "benefit_size": 16,
+        "show_buttons": true,
+        "primary_button_label": "DÉCOUVRIR ROYAL TOFU",
+        "primary_button_link": "shopify://products/royal-tofu",
+        "secondary_button_label": "",
+        "secondary_button_link": "",
+        "button_radius": 40,
+        "primary_button_bg": "#2b211b",
+        "primary_button_text": "#ffffff",
+        "secondary_button_text": "#2b211b",
+        "secondary_button_border": "#2b211b",
+        "mobile_full_width_buttons": true,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "mobile_padding_top": 50,
+        "mobile_padding_bottom": 50
+      }
+    },
+    "carousel_XTKdh4": {
+      "type": "carousel",
+      "blocks": {
+        "static-header": {
+          "type": "group",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 16,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_93hxmb": {
+              "type": "text",
+              "name": "t:names.header",
+              "settings": {
+                "text": "<h2>Royal Tofu dans la vraie vie</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_93hxmb"
+          ]
+        },
+        "static-carousel-content": {
+          "type": "_carousel-content",
+          "name": "t:names.carousel_content",
+          "static": true,
+          "settings": {
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "height": "fit",
+            "position": "top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "card_ay7Gf8": {
+              "type": "_card",
+              "name": "t:names.card",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "aspect_ratio": "adapt",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_HVDTJA": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/royaltofu-rencontre-sphynx-20261228.jpg",
+                    "link": "",
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_Exm8Cy": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_7yR6tm": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_HVDTJA",
+                "text_Exm8Cy",
+                "text_7yR6tm"
+              ]
+            },
+            "card_YmY3QE": {
+              "type": "_card",
+              "name": "t:names.card",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "aspect_ratio": "adapt",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_JLHL7T": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/royaltofu-rencontre-chat-blanc-20261228.jpg",
+                    "link": "",
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_EXQiyV": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_kqqHQk": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_JLHL7T",
+                "text_EXQiyV",
+                "text_kqqHQk"
+              ]
+            },
+            "card_DKmUe7": {
+              "type": "_card",
+              "name": "t:names.card",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "aspect_ratio": "adapt",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_W63Fgk": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/royaltofu-demonstration-evenement-20261228.jpg",
+                    "link": "",
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_tPmrR4": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_zMqjXd": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_W63Fgk",
+                "text_tPmrR4",
+                "text_zMqjXd"
+              ]
+            },
+            "card_DYEtAg": {
+              "type": "_card",
+              "name": "t:names.card",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "aspect_ratio": "adapt",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_3eci46": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/royaltofu-kiosque-20261228.jpg",
+                    "link": "",
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_GA7Fe6": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_Xq8j4B": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_3eci46",
+                "text_GA7Fe6",
+                "text_Xq8j4B"
+              ]
+            },
+            "card_ExcKyX": {
+              "type": "_card",
+              "name": "t:names.card",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "aspect_ratio": "adapt",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_n7UpMX": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/royaltofu-rencontre-boulepoils-20261228.jpg",
+                    "link": "",
+                    "image_ratio": "portrait",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_n7UpMX"
+              ]
+            }
+          },
+          "block_order": [
+            "card_ay7Gf8",
+            "card_YmY3QE",
+            "card_DKmUe7",
+            "card_DYEtAg",
+            "card_ExcKyX"
+          ]
+        }
+      },
+      "name": "t:names.carousel",
+      "settings": {
+        "columns": 4,
+        "mobile_columns": "1",
+        "section_width": "page-width",
+        "columns_gap": 12,
+        "color_scheme": "",
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
     "benefits_cat_pXrpy3": {
       "type": "benefits-cat",
       "blocks": {
         "benefit_PKwnRH": {
           "type": "benefit",
           "settings": {
-            "icon": "⚡",
+            "icon": "",
             "title": "Agglomération rapide",
             "text": "Forme des blocs serrés rapidement, pour un nettoyage simple et propre."
           }
@@ -216,7 +909,7 @@
         "benefit_XxMfki": {
           "type": "benefit",
           "settings": {
-            "icon": "🌿",
+            "icon": "",
             "title": "Contrôle des odeurs",
             "text": "Aide à emprisonner les odeurs avant qu’elles se répandent dans la maison."
           }
@@ -224,7 +917,7 @@
         "benefit_THmBKN": {
           "type": "benefit",
           "settings": {
-            "icon": "☁️",
+            "icon": "",
             "title": "Sans poussière",
             "text": "Un versement plus propre sans poussière contrairement a une litière d’argile traditionnelle."
           }
@@ -232,7 +925,7 @@
         "benefit_VJKb4T": {
           "type": "benefit",
           "settings": {
-            "icon": "🐾",
+            "icon": "",
             "title": "Moins de traces",
             "text": "Sa forme en granules aide à garder la litière dans le bac, et moins sur vos planchers."
           }
@@ -273,8 +966,8 @@
         "card_padding": 30,
         "card_min_height": 250,
         "card_radius": 24,
-        "enable_shadow": true,
-        "enable_hover": true,
+        "enable_shadow": false,
+        "enable_hover": false,
         "mobile_columns": "1",
         "mobile_padding_top": 56,
         "mobile_padding_bottom": 56,
@@ -318,84 +1011,296 @@
         "button_text_color": "#ffffff"
       }
     },
-    "royal_tofu_image_text_4HMAyj": {
-      "type": "royal-tofu-image-text",
+    "royal_formula_cards_CAgPDz": {
+      "type": "royal-formula-cards",
       "blocks": {
-        "benefit_iw4P8U": {
-          "type": "benefit",
+        "formula_card_QhXrGi": {
+          "type": "formula_card",
           "settings": {
-            "icon": "✓",
-            "text": "Sans poussière"
+            "title": "Natural",
+            "text": "<ul><li>Plant-based tofu litter</li><li>Unscented for sensitive cats</li><li>Low-tracking and low-dust</li><li>Flushable in small quantities</li></ul>",
+            "link_label": "",
+            "link": ""
           }
         },
-        "benefit_UwghPm": {
-          "type": "benefit",
+        "formula_card_8xXrBK": {
+          "type": "formula_card",
           "settings": {
-            "icon": "✓",
-            "text": "Fibres de soja naturelles"
+            "title": "Lavender",
+            "text": "<ul><li>Plant-based tofu litter</li><li>Light fresh lavender scent</li><li>Helps control litter box odor</li><li>Low-tracking and easy to scoop</li></ul>",
+            "link_label": "",
+            "link": ""
           }
         },
-        "benefit_QD3ECj": {
-          "type": "benefit",
+        "formula_card_kFC98a": {
+          "type": "formula_card",
           "settings": {
-            "icon": "✓",
-            "text": "Formule végétale biodégradable"
+            "title": "Baby Powder",
+            "text": "<ul><li>Plant-based tofu litter</li><li>Soft clean scent for everyday use</li><li>Fast clumping for simple cleanup</li><li>Made for a fresher home</li></ul>",
+            "link_label": "",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "benefit_iw4P8U",
-        "benefit_UwghPm",
-        "benefit_QD3ECj"
+        "formula_card_QhXrGi",
+        "formula_card_8xXrBK",
+        "formula_card_kFC98a"
       ],
-      "name": "Royal Tofu Image Text",
+      "disabled": true,
+      "name": "Royal Formula Cards",
       "settings": {
-        "image": "shopify://shop_images/hf_20260607_215809_b49f01c4-0f2c-438f-b834-56e5215d8385.png",
-        "image_alt": "Royal Tofu cat litter",
-        "eyebrow": "",
-        "heading": "Une alternative plus douce pour les voies respiratoires.",
-        "text": "<p>Les litières traditionnelles à base d’argile peuvent libérer de fines particules de poussière à chaque utilisation. La litière Royal Tofu est fabriquée à partir de fibres de soja naturelles, elle est sans poussière, aidant à créer un environnement plus propre et plus confortable pour votre chat et votre maison.</p>",
-        "reverse_layout": false,
-        "mobile_image_first": true,
-        "text_alignment": "left",
-        "mobile_text_alignment": "center",
-        "image_ratio": "1 / 1",
-        "image_position": "center center",
-        "section_width": 1200,
-        "content_width": 560,
-        "desktop_gap": 60,
-        "mobile_gap": 30,
-        "image_radius": 24,
-        "background_color": "#f4efe6",
-        "image_background": "#eee7dc",
-        "eyebrow_color": "#7b6654",
-        "heading_color": "#2b211b",
-        "text_color": "#4b4038",
-        "strong_text_color": "#2b211b",
-        "benefit_text_color": "#2b211b",
-        "icon_bg": "#ffffff",
-        "icon_color": "#2b211b",
-        "eyebrow_size": 12,
-        "heading_size": 52,
-        "mobile_heading_size": 34,
-        "text_size": 18,
-        "mobile_text_size": 16,
-        "benefit_size": 16,
-        "show_buttons": true,
-        "primary_button_label": "DÉCOUVRIR ROYAL TOFU",
-        "primary_button_link": "shopify://products/royal-tofu",
-        "secondary_button_label": "",
-        "secondary_button_link": "",
-        "button_radius": 40,
-        "primary_button_bg": "#2b211b",
-        "primary_button_text": "#ffffff",
-        "secondary_button_text": "#2b211b",
-        "secondary_button_border": "#2b211b",
-        "mobile_full_width_buttons": true,
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "mobile_padding_top": 50,
-        "mobile_padding_bottom": 50
+        "show_header": true,
+        "eyebrow": "Find Your Formula",
+        "heading": "<p>Choose Your <strong>Cat’s Royal Match.</strong></p>",
+        "description": "<p>Every home and every cat is different. Choose the Royal Tofu scent that fits your routine, from soft and fresh to simple and unscented.</p>",
+        "button_label": "Shop Royal Tofu",
+        "button_link": "",
+        "button_text_transform": "uppercase",
+        "section_width": 1180,
+        "header_width": 760,
+        "header_alignment": "center",
+        "columns_desktop": "3",
+        "columns_tablet": "2",
+        "padding_top_desktop": 84,
+        "padding_bottom_desktop": 84,
+        "padding_side_desktop": 40,
+        "header_spacing": 42,
+        "card_gap_desktop": 22,
+        "image_height_desktop": 320,
+        "card_padding_desktop": 26,
+        "button_spacing_desktop": 40,
+        "button_height_desktop": 56,
+        "button_min_width": 220,
+        "columns_mobile": "1",
+        "padding_top_mobile": 56,
+        "padding_bottom_mobile": 56,
+        "padding_side_mobile": 16,
+        "header_spacing_mobile": 30,
+        "card_gap_mobile": 18,
+        "image_height_mobile": 260,
+        "card_padding_mobile": 22,
+        "button_spacing_mobile": 28,
+        "button_height_mobile": 56,
+        "pill_size_desktop": 12,
+        "pill_size_mobile": 11,
+        "heading_size_desktop": 46,
+        "heading_size_mobile": 34,
+        "heading_line_height": 98,
+        "heading_line_height_mobile": 98,
+        "text_size_desktop": 18,
+        "text_size_mobile": 16,
+        "card_heading_size_desktop": 26,
+        "card_heading_size_mobile": 24,
+        "card_text_size_desktop": 15,
+        "card_text_size_mobile": 15,
+        "button_size_desktop": 15,
+        "button_size_mobile": 15,
+        "card_link_size": 14,
+        "pill_padding_vertical": 9,
+        "pill_padding_horizontal": 18,
+        "pill_padding_vertical_mobile": 8,
+        "pill_padding_horizontal_mobile": 16,
+        "pill_spacing": 18,
+        "pill_spacing_mobile": 16,
+        "description_spacing": 16,
+        "description_spacing_mobile": 14,
+        "card_title_spacing": 12,
+        "card_title_spacing_mobile": 10,
+        "card_radius": 18,
+        "card_border_width": 1,
+        "pill_border_width": 1,
+        "button_border_width": 0,
+        "button_radius": 50,
+        "enable_card_shadow": true,
+        "enable_hover_lift": true,
+        "image_fit": "cover",
+        "card_text_alignment": "left",
+        "section_background": "#f7f2ea",
+        "heading_color": "#111111",
+        "heading_accent": "#fead16",
+        "text_color": "#333333",
+        "pill_background": "#ffc860",
+        "pill_text_color": "#111111",
+        "pill_border_color": "#ffc860",
+        "card_background": "#ffffff",
+        "card_border_color": "#e6ded2",
+        "card_heading_color": "#111111",
+        "card_text_color": "#333333",
+        "image_background": "#efe8db",
+        "button_background": "#111111",
+        "button_text_color": "#ffffff",
+        "button_border_color": "#111111"
+      }
+    },
+    "section_tK4RML": {
+      "type": "section",
+      "blocks": {
+        "image_iCDBqX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/royaltofu-boutique-20261228.jpg",
+            "link": "",
+            "image_ratio": "portrait",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_xcWNMG": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_PF7AHY": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h2>Rencontrez Royal Tofu</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_LDVmfB": {
+              "type": "text",
+              "settings": {
+                "text": "<p>En boutique et lors de nos rencontres, découvrez Royal Tofu de plus près.</p>",
+                "width": "fit-content",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_gyXaL7": {
+              "type": "button",
+              "settings": {
+                "label": "Acheter maintenant",
+                "link": "shopify://collections/all",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_PF7AHY",
+            "text_LDVmfB",
+            "button_gyXaL7"
+          ]
+        }
+      },
+      "block_order": [
+        "image_iCDBqX",
+        "group_xcWNMG"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
       }
     },
     "herbans_comparison_v2_aNw7RP": {
@@ -563,136 +1468,16 @@
         "royal_label_color": "#ffd26f",
         "footnote_color": "#111111"
       }
-    },
-    "royal_formula_cards_CAgPDz": {
-      "type": "royal-formula-cards",
-      "blocks": {
-        "formula_card_QhXrGi": {
-          "type": "formula_card",
-          "settings": {
-            "title": "Natural",
-            "text": "<ul><li>Plant-based tofu litter</li><li>Unscented for sensitive cats</li><li>Low-tracking and low-dust</li><li>Flushable in small quantities</li></ul>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "formula_card_8xXrBK": {
-          "type": "formula_card",
-          "settings": {
-            "title": "Lavender",
-            "text": "<ul><li>Plant-based tofu litter</li><li>Light fresh lavender scent</li><li>Helps control litter box odor</li><li>Low-tracking and easy to scoop</li></ul>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "formula_card_kFC98a": {
-          "type": "formula_card",
-          "settings": {
-            "title": "Baby Powder",
-            "text": "<ul><li>Plant-based tofu litter</li><li>Soft clean scent for everyday use</li><li>Fast clumping for simple cleanup</li><li>Made for a fresher home</li></ul>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "formula_card_QhXrGi",
-        "formula_card_8xXrBK",
-        "formula_card_kFC98a"
-      ],
-      "disabled": true,
-      "name": "Royal Formula Cards",
-      "settings": {
-        "show_header": true,
-        "eyebrow": "Find Your Formula",
-        "heading": "<p>Choose Your <strong>Cat’s Royal Match.</strong></p>",
-        "description": "<p>Every home and every cat is different. Choose the Royal Tofu scent that fits your routine, from soft and fresh to simple and unscented.</p>",
-        "button_label": "Shop Royal Tofu",
-        "button_link": "",
-        "button_text_transform": "uppercase",
-        "section_width": 1180,
-        "header_width": 760,
-        "header_alignment": "center",
-        "columns_desktop": "3",
-        "columns_tablet": "2",
-        "padding_top_desktop": 84,
-        "padding_bottom_desktop": 84,
-        "padding_side_desktop": 40,
-        "header_spacing": 42,
-        "card_gap_desktop": 22,
-        "image_height_desktop": 320,
-        "card_padding_desktop": 26,
-        "button_spacing_desktop": 40,
-        "button_height_desktop": 56,
-        "button_min_width": 220,
-        "columns_mobile": "1",
-        "padding_top_mobile": 56,
-        "padding_bottom_mobile": 56,
-        "padding_side_mobile": 16,
-        "header_spacing_mobile": 30,
-        "card_gap_mobile": 18,
-        "image_height_mobile": 260,
-        "card_padding_mobile": 22,
-        "button_spacing_mobile": 28,
-        "button_height_mobile": 56,
-        "pill_size_desktop": 12,
-        "pill_size_mobile": 11,
-        "heading_size_desktop": 46,
-        "heading_size_mobile": 34,
-        "heading_line_height": 98,
-        "heading_line_height_mobile": 98,
-        "text_size_desktop": 18,
-        "text_size_mobile": 16,
-        "card_heading_size_desktop": 26,
-        "card_heading_size_mobile": 24,
-        "card_text_size_desktop": 15,
-        "card_text_size_mobile": 15,
-        "button_size_desktop": 15,
-        "button_size_mobile": 15,
-        "card_link_size": 14,
-        "pill_padding_vertical": 9,
-        "pill_padding_horizontal": 18,
-        "pill_padding_vertical_mobile": 8,
-        "pill_padding_horizontal_mobile": 16,
-        "pill_spacing": 18,
-        "pill_spacing_mobile": 16,
-        "description_spacing": 16,
-        "description_spacing_mobile": 14,
-        "card_title_spacing": 12,
-        "card_title_spacing_mobile": 10,
-        "card_radius": 18,
-        "card_border_width": 1,
-        "pill_border_width": 1,
-        "button_border_width": 0,
-        "button_radius": 50,
-        "enable_card_shadow": true,
-        "enable_hover_lift": true,
-        "image_fit": "cover",
-        "card_text_alignment": "left",
-        "section_background": "#f7f2ea",
-        "heading_color": "#111111",
-        "heading_accent": "#fead16",
-        "text_color": "#333333",
-        "pill_background": "#ffc860",
-        "pill_text_color": "#111111",
-        "pill_border_color": "#ffc860",
-        "card_background": "#ffffff",
-        "card_border_color": "#e6ded2",
-        "card_heading_color": "#111111",
-        "card_text_color": "#333333",
-        "image_background": "#efe8db",
-        "button_background": "#111111",
-        "button_text_color": "#ffffff",
-        "button_border_color": "#111111"
-      }
     }
   },
   "order": [
     "image_banner_hrqVbK",
     "royal_tofu_scents_t7QdBz",
-    "benefits_cat_pXrpy3",
     "royal_tofu_image_text_4HMAyj",
-    "herbans_comparison_v2_aNw7RP",
-    "royal_formula_cards_CAgPDz"
+    "carousel_XTKdh4",
+    "benefits_cat_pXrpy3",
+    "royal_formula_cards_CAgPDz",
+    "section_tK4RML",
+    "herbans_comparison_v2_aNw7RP"
   ]
 }
